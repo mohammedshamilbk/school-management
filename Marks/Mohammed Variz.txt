@@ -1,0 +1,11 @@
+
+-----------------------------------------
+Student Name      : Mohammed Variz
+Date of Birth     : 13/09/2005
+Parent's Name     : Munner
+Place             : SP nager
+School            : Sawmijis
+Roll No           : 42
+Subject           : Bio Science
+Marks             : 510/310
+-----------------------------------------
